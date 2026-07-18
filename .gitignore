@@ -1,0 +1,39 @@
+# Gradle
+.gradle/
+build/
+target/
+out/
+
+# Serenity BDD
+target/site/serenity/
+**/site/serenity/
+**/serenity-reports/
+serenity-reports/
+*.json
+*.xml
+!gradle-wrapper.xml
+
+# Logs
+*.log
+
+# IDE - IntelliJ
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# VS Code
+.vscode/
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# Java
+*.class
+
+# Temporary files
+tmp/
+temp/
